@@ -28,6 +28,22 @@
   }
 }
 
+// Between the phone breakpoint and the theme's 64em (1024px) breakpoint, the
+// theme anchors the "Info" dropdown to the button's right edge, so it opens to
+// the left. Anchor it to the left edge instead so it opens to the right.
+@media (min-width: 768px) and (max-width: 1023px) {
+  .author__urls {
+    inset-inline-end: auto;
+    inset-inline-start: 0;
+  }
+
+  // Keep the dropdown's pointer arrow under the button.
+  .author__urls::before,
+  .author__urls::after {
+    inset-inline-start: 20px;
+  }
+}
+
 // Responsive 16:9 wrapper for embedded video (padding-bottom keeps the ratio in
 // browsers without `aspect-ratio`).
 .video-embed {
@@ -55,4 +71,26 @@
   background-color: #F0F8FF;
   padding: 0.625em 0.875em;
   margin: 0 0 1.25em 0;
+}
+
+// Keynote speaker: round photo beside the bio, moving above it once the bio
+// column would drop below roughly ten words per line.
+.keynote {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1em 1.5em;
+  margin-bottom: 1.5em;
+}
+
+.keynote-photo {
+  flex: 0 0 150px;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.keynote-bio {
+  flex: 1 1 28em;
 }

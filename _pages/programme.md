@@ -4,11 +4,9 @@ title: "Programme"
 ---
 
 <p class="draft-notice">
-<strong>Draft site.</strong> The HealTAC 2027 programme has not yet been drafted.
-</p>
-
 The programme for HealTAC 2027 will be published on this page once the dates, venue and
 accepted contributions have been confirmed.
+</p>
 
 As in previous years, the conference is expected to include:
 
