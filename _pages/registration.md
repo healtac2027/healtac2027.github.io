@@ -4,7 +4,7 @@ title: "Registration"
 ---
 
 <p class="draft-notice">
-<strong>Draft site.</strong> Registration for HealTAC 2027 is not yet open.
+Registration details for HealTAC 2027 will be available soon!
 </p>
 
 Registration for HealTAC 2027 will open in due course. Fees, the registration link and the

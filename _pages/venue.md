@@ -3,12 +3,29 @@ permalink: /venue/
 title: "Venue"
 ---
 
-<p class="draft-notice"><strong>Draft site.</strong> HealTAC 2027 will be held in Sheffield. The
-exact building and room are still being confirmed.</p>
+<p class="draft-notice">The location of the workshops is still to be confirmed.</p>
 
 HealTAC 2027 will be hosted by the [University of Sheffield](https://www.sheffield.ac.uk/) in
-**Sheffield, United Kingdom**. The specific venue will be published on this page, together with
-the address, maps, accessibility information and directions from the railway station.
+**Sheffield, United Kingdom**.
+
+## The Diamond
+
+The main conference will take place in **Lecture Theatre 5** in
+[The Diamond](https://www.sheffield.ac.uk/diamond/home), one of the University of Sheffield's
+teaching buildings. Lecture Theatre 5 is on the basement level of the building. Accessibility
+information for the building is available in the
+[AccessAble guide to The Diamond](https://www.accessable.co.uk/university-of-sheffield/access-guides/the-diamond).
+
+**Address:** The Diamond, 32 Leavygreave Road, Sheffield S3 7RD
+([view on map](https://www.google.com/maps/search/?api=1&query=The+Diamond+University+of+Sheffield))
+
+The Diamond is on the University's main campus, a short walk from Sheffield city centre.
+
+## Workshops
+
+The location of the workshops has not yet been confirmed, but they are expected to be held in
+The Diamond as well. If they take place elsewhere, it will be close by on campus. Details will be
+published on this page once confirmed.
 
 ## About Sheffield
 

@@ -4,7 +4,7 @@ title: "Publication"
 ---
 
 <p class="draft-notice">
-<strong>Draft site.</strong> Post-conference publication arrangements for 2027 are to be confirmed.
+Post-conference publication arrangements for 2027 are to be confirmed.
 </p>
 
 We will publish an online list of accepted abstracts.

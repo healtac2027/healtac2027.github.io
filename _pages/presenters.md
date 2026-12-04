@@ -4,7 +4,7 @@ title: "Instructions for Presenters"
 ---
 
 <p class="draft-notice">
-<strong>Draft site.</strong> Instructions for presenters will be published after notification of
+Instructions for presenters will be published after notification of
 acceptance.
 </p>
 

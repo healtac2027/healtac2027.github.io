@@ -73,16 +73,22 @@ author:
 
             <tr>
               <td style="padding:6px 4px; vertical-align: top;"><strong>Conference</strong></td>
-              <td style="padding:6px 4px; vertical-align: top;">TBC</td>
+              <td style="padding:6px 4px; vertical-align: top;">14-16 June 2027</td>
             </tr>
 
           </tbody>
         </table>
       icon: "far fa-calendar-alt"
       url: "javascript:void(0)"
-    - label: "<strong style='color:#6495ED;'>KEYNOTES</strong><br><span style='color: black;'>To be announced</span>"
+    - label: "<strong style='color:#6495ED;'>KEYNOTES</strong>"
       icon: "fas fa-user-friends"
       url: /keynotes/
+    - label: "<span style='color: black;'>Honghan Wu</span>"
+      icon: "fas fa-user"
+      url: "https://www.gla.ac.uk/schools/healthwellbeing/staff/honghanwu/#biography"
+    - label: "<span style='color: black;'>Karin Verspoor</span>"
+      icon: "fas fa-user"
+      url: "https://www.rmit.edu.au/profiles/v/karin-verspoor"
     - label: "<strong style='color:#6495ED;'>SPONSORS</strong><br><span style='color: black;'>To be confirmed</span>"
       icon: "fas fa-handshake"
       url: "javascript:void(0)"

@@ -4,7 +4,7 @@ title: "Submission"
 ---
 
 <html>
-<meta name="viewport" content="width=device-width, initial-scale=1"> 
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <head>
 <style>
 body {
@@ -44,11 +44,11 @@ td {
 </head>
 <body>
 
-<p class="draft-notice"><strong>Draft site.</strong> Submissions for HealTAC 2027 are not yet open.
+<p class="draft-notice">Submissions for HealTAC 2027 are not yet open.
 The contribution types below are indicative and follow previous years; deadlines, the submission
-site and the 2027 template are still to be confirmed.</p>
+site and the 2027 template are still to be confirmed. <strong>Please expect updates to this page</strong>.</p>
 
-<h3>The submission site for HealTAC 2027 will be announced here.</h3>
+<h3>The submission site for HealTAC 2027 will be announced here soon!</h3>
 
 <h2>Contribution types</h2>
 <h4 style="color:#009999;">Extended abstracts</h4>
@@ -60,14 +60,14 @@ site and the 2027 template are still to be confirmed.</p>
 
 <h4 style="color:#009999;">Software demo sessions</h4>
 Demo sessions will provide a forum for demonstration of solutions and projects to the wider community. Proposals for demos should use the template for extended abstracts and follows the same submission guideline.
-  
+
 <h4 style="color:#009999;">PhD and fellowship projects</h4>
 <p>Submissions by PhD students or early career researchers will be presented at the separate forum. These should present ongoing PhD research (in any stage) or a planned fellowship application. The forum will provide an opportunity to receive constructive feedback from the community, including a panel that will consist of the keynote speakers and experts in different areas.
 </p>
 <p>Contributions should consist of <strong>up to 4 pages (excluding references and study context)</strong> and will be treated separately from the other submissions.</p>
-<h4 style="color:#009999;">Proposals for panel discussions</h4>                         
+<h4 style="color:#009999;">Proposals for panel discussions</h4>
 Panel discussions can be proposed to address the main challenges in processing healthcare free-text or to discuss the future of particular methodologies. Panels will be allocated up to 1.5 hour slots for discussions. Proposals for panels should consists of up to 2 pages.
-                                                                                                                
+
 <h4 style="color:#009999;">Submission Template</h4>
 <p>A HealTAC 2027 template will be published here. In the meantime, the templates used in previous
 years give the expected format: <a href="https://github.com/healtac2024/healtac2024.github.io/raw/main/_data/Template-HealTAC2022.zip" download>Latex</a>, <a href="https://www.overleaf.com/latex/templates/healtac2024-template/sqgwgbcqsmdx">Overleaf</a>.</p>
@@ -93,17 +93,17 @@ years give the expected format: <a href="https://github.com/healtac2024/healtac2
     <td>Notification of acceptance</td>
     <td>TBC</td>
   </tr>
-  
+
   <tr>
     <td>Workshops</td>
     <td>TBC</td>
   </tr>
-  
+
   <tr>
     <td>Conference</td>
-    <td>TBC</td>
+    <td>14-16 June 2027</td>
   </tr>
 </table>
- 
+
 </body>
 </html>

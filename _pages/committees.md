@@ -4,7 +4,7 @@ title: "Committees"
 ---
 
 <html>
-<meta name="viewport" content="width=device-width, initial-scale=1"> 
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <head>
 <style>
 body {
@@ -36,24 +36,26 @@ a:active {
 }
 </style>
 </head>
-    
+
 <body>
 
-<p class="draft-notice"><strong>Draft site.</strong> The HealTAC 2027 organising committees are
+<p class="draft-notice">The HealTAC 2027 organising committees are
 still being formed. Roles marked <em>to be confirmed</em> will be filled in as appointments are
-agreed.</p>
+made.</p>
 
-    <h4>Conference Chairs</h4> 
+    <h4>Conference Chairs</h4>
     <ul>
-      <li class="tbc">To be confirmed</li>
+      <li>Xingyi Song, University of Sheffield</li>
+      <li>Ning Ma, University of Sheffield</li>
     </ul>
-    <h4>Conference Manager</h4> 
+    <h4>Conference Manager</h4>
     <ul>
-      <li class="tbc">To be confirmed</li>
+      <li>Joanna Wright, University of Sheffield</li>
     </ul>
     <h4>Programme Committee Chairs</h4>
     <ul>
-      <li class="tbc">To be confirmed</li>
+      <li>Franz Gruber, University of Edinburgh</li>
+      <li>Hang Dong, University of Exeter</li>
     </ul>
   <h4>Patient and Public Engagement Representatives</h4>
   <ul>
@@ -61,42 +63,40 @@ agreed.</p>
   </ul>
   <h4>Website</h4>
     <ul>
-      <li class="tbc">To be confirmed</li>
+      <li>Owen Cook, University of Sheffield</li>
+      <li>Charlie Grimshaw, University of Sheffield</li>
     </ul>
     <h4>PhD Forum Chairs</h4>
     <ul>
-      <li class="tbc">To be confirmed</li>
+      <li>Matúš Falis, University of Edinburgh</li>
+      <li>Tao Wang, King's College London</li>
     </ul>
     <h4>Industrial Forum and Demos Chairs</h4>
     <ul>
       <li class="tbc">To be confirmed</li>
     </ul>
-    <h4>Tutorial/Workshop Chairs</h4>   
+    <h4>Tutorial/Workshop Chairs</h4>
     <ul>
-      <li class="tbc">To be confirmed</li>
+      <li>Arlene Casey, University of Edinburgh</li>
+      <li>Saskia Sanderson, King's College London</li>
     </ul>
     <h4>Publicity Chairs</h4>
     <ul>
-      <li class="tbc">To be confirmed</li>
+      <li>Jaya Chaturvedi, King's College London</li>
+      <li>Leo Xinyue Zhang, King's College London</li>
     </ul>
     <h4>Post-conference Publication Chairs</h4>
     <ul>
       <li class="tbc">To be confirmed</li>
     </ul>
-   
-  <h4>Steering Committee</h4> 
+
+  <h4>Steering Committee</h4>
 <ul>
-  <li>Honghan Wu, University of Glasgow</li>
+  <li>Angus Roberts, King's College London</li>
   <li>Goran Nenadic, University of Manchester</li>
   <li>Paul Rayson, Lancaster University</li>
-  <li>Robert Stewart, King's College London</li>
+  <li>Arlene Casey, University of Edinburgh</li>
 </ul>
-
- <h4>Reviewers</h4>
- <ul>
-   <li class="tbc">The reviewer list will be published once the programme committee has been
-   formed and reviewing is complete.</li>
- </ul>
 
 </body>
 </html>

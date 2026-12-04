@@ -51,9 +51,8 @@ title: "Calls"
 
 <body>
 
-<p class="draft-notice"><strong>Draft site.</strong> The call for contributions for HealTAC 2027 has
-not yet been issued. The text below is indicative; the theme, deadlines and submission details are
-still to be confirmed.</p>
+<p class="draft-notice">The call for contributions for HealTAC 2027 has
+not yet been issued. <strong>Please check back later for key dates</strong>.</p>
 
 <h3>Please refer to the <a href="{{ "/submissions/" | relative_url }}">Submission page</a> for the detailed formats.</h3>
 
